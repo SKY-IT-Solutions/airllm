@@ -380,6 +380,8 @@ def get_accelerate_model(args, checkpoint_dir):
     from transformers import AutoConfig
 
 
+import utils.transport
+import utils.session
     config = AutoConfig.from_pretrained(args.model_name_or_path)
     config.rope_scaling['factor'] = 32.0
 
